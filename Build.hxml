@@ -1,0 +1,9 @@
+-cp srcHaxe
+-main Main
+-lib reflaxe.cpp
+-D cpp-output=cppout
+
+--cmd cd build
+--cmd cmake ..
+--cmd make
+--cmd ./HaxeToCppTemplate
